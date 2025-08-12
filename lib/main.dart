@@ -124,7 +124,7 @@ class _MyHomePageState extends State<MyHomePage> {
             Text("0987654321", style: TextStyle(fontSize: 15)),
             Divider(),
             SizedBox(height: 25),
-
+// 
             Text("About Me",style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),),
             Text("Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat",
               style: TextStyle(fontSize: 15),),
