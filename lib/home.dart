@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'product_detail.dart';
 
 class Home extends StatefulWidget {
   const Home({super.key, required this.title});
@@ -116,7 +117,7 @@ class _MyHome extends State<Home> {
                       ),
                       const SizedBox(height: 8),
 
-                      // Tombol beli
+                      // Tombol detail produk
                       Padding(
                         padding: const EdgeInsets.all(8),
                         child: ElevatedButton(
@@ -129,15 +130,18 @@ class _MyHome extends State<Home> {
                             ),
                           ),
                           onPressed: () {
-                            ScaffoldMessenger.of(context).showSnackBar(
-                              SnackBar(
-                                content: Text(
-                                  "${product["name"]} ditambahkan ke keranjang",
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => ProductDetail(
+                                  name: product["name"]!,
+                                  price: product["price"]!,
+                                  image: product["image"]!,
                                 ),
                               ),
                             );
                           },
-                          child: const Text("Beli"),
+                          child: const Text("Detail Produk"),
                         ),
                       ),
                     ],

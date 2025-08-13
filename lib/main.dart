@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
       routes: {
         '/': (context) => const Home(title: 'Home'),
         '/profile': (context) => const MyHomePage(title: 'Profile'),
-        },
-        );
-        }
+      },
+    );
+  }
 }
